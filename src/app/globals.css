@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f7f4ee;
+  --surface: #ffffff;
+  --surface-2: #f1ede4;
+  --ink: #1d1b17;
+  --muted: #6d675c;
+  --line: #e4ded1;
+  --gold: #9a7414;
+  --gold-soft: #f4ead0;
+  --silver: #5f6b78;
+  --silver-soft: #e8ecf0;
+  --pos: #1c7a4a;
+  --neg: #b42318;
+  --warn: #a15c07;
+  --warn-soft: #fdf0d9;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --down: #ec4647;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #11100e;
+  --surface: #1a1916;
+  --surface-2: #23211d;
+  --ink: #f3efe7;
+  --muted: #a49e92;
+  --line: #2f2c27;
+  --gold: #e0b95c;
+  --gold-soft: #2e2615;
+  --silver: #b3bec9;
+  --silver-soft: #23282e;
+  --pos: #5fc990;
+  --neg: #f4897f;
+  --warn: #f0b458;
+  --warn-soft: #2f2413;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --series-3: #00a888;
+  --down: #eb6263;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-silver: var(--silver);
+  --color-silver-soft: var(--silver-soft);
+  --color-pos: var(--pos);
+  --color-neg: var(--neg);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-series-1: var(--series-1);
+  --color-series-2: var(--series-2);
+  --color-series-3: var(--series-3);
+  --color-down: var(--down);
+  --font-sans: var(--font-geist-sans);
+  --font-display: var(--font-fraunces);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+input, select, textarea {
+  font-size: 16px; /* stops iOS zooming into inputs */
+}
